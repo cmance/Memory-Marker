@@ -103,3 +103,4 @@ bin/
 obj/
 *.dll
 *.exe
+local.props

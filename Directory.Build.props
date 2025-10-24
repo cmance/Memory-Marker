@@ -1,4 +1,7 @@
 <Project>
+  <!-- Import local.props if it exists for local development settings -->
+  <Import Project="local.props" Condition="Exists('local.props')" />
+  
   <PropertyGroup>
     <!-- Check for environment variable SPT_REFERENCES -->
     <SPTReferencesPath Condition="'$(SPT_REFERENCES)' != ''">$(SPT_REFERENCES)</SPTReferencesPath>

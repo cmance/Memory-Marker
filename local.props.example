@@ -1,0 +1,10 @@
+<Project>
+  <!-- Copy this file to "local.props" and adjust paths for your system -->
+  <PropertyGroup>
+    <!-- Path to SPT EscapeFromTarkov_Data directory -->
+    <SPT_REFERENCES>C:\SPT\EscapeFromTarkov_Data</SPT_REFERENCES>
+    
+    <!-- (Optional) Path to SPT BepInEx plugins directory for auto-deploy after build -->
+    <SPT_PLUGINS>C:\SPT\BepInEx\plugins</SPT_PLUGINS>
+  </PropertyGroup>
+</Project>
