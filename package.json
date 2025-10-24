@@ -1,0 +1,15 @@
+{
+  "name": "MemoryMarker",
+  "version": "1.0.0",
+  "author": "cmance",
+  "license": "MIT",
+  "main": "MemoryMarker.dll",
+  "description": "Single Player Tarkov mod to help you level perception and attention.",
+  "keywords": [
+    "SPT",
+    "Tarkov",
+    "Skills",
+    "Perception",
+    "Attention"
+  ]
+}

@@ -1,0 +1,7 @@
+<Project>
+  <PropertyGroup>
+    <!-- Check for environment variable SPT_REFERENCES -->
+    <SPTReferencesPath Condition="'$(SPT_REFERENCES)' != ''">$(SPT_REFERENCES)</SPTReferencesPath>
+    <SPTPluginsPath Condition="'$(SPT_PLUGINS)' != ''">$(SPT_PLUGINS)</SPTPluginsPath>
+  </PropertyGroup>
+</Project>
